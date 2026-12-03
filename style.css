@@ -1,0 +1,96 @@
+.Bullets{
+    font-family: "Georgia", serif;
+    font-size: larger;
+    margin-left: 5cm;
+}
+.text{
+    font-family: "Georgia", serif;
+    font-size: large;
+    text-align: center;
+    text-decoration: none;
+    margin-top: 35px;
+}
+.route-title{
+    display: block;
+    width: 100%;
+    text-align: center;
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    background-color: #00ffea;
+   padding: 12px 12px;
+   border-radius: 10px;
+   font-weight: bold;
+   transition: 0.2s;
+   border: 2px  solid   #000000;
+   margin-top: 0.5cm;
+}
+.route-title:hover{
+    background-color: #ffffff;
+    color: #000000;
+}
+
+.Top-heading{
+    text-align: center;
+    font-family: "Georgia", serif;
+    font-size: 50px;
+    padding-left: 5px;
+}
+.time{   
+    text-align: center;
+    color: #000000;
+    font-family: "Georgia", serif;
+    font-weight: bold;
+}    
+.terminal{
+     color: #850000;
+     font-family: "Georgia", serif;
+    padding-top: 2px;
+    padding-bottom: 5px;
+    font-size: 50px;
+    text-align: center;
+}
+.fare{
+    text-align: center;
+    padding-bottom: 20em;
+     font-family: "Georgia", serif;
+}
+.BusLocation{
+    width: 650px;
+    max-width: 100%;
+    display: block;
+    margin: 0 auto;
+    margin-top: -40px;
+     font-family: "Georgia", serif;
+}
+    .price{
+        font-size: 55px;
+        padding-top: 30px;
+         text-align:center;
+        font-weight: bold;
+         font-family: "Georgia", serif;
+         text-decoration: underline;
+           
+    }
+
+    .student{
+    font-size: 55px;
+        padding-top: 30px;
+         text-align:center;
+        font-weight: bold;
+         font-family: "Georgia", serif;
+
+    }
+
+    body{
+        background-color: lightblue;
+        
+    }
+              
+    #routeList{
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+        max-width: 2000px;
+        padding: 0 20px;
+        
+    }
